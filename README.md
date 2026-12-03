@@ -1,4 +1,3 @@
-[![Build Status](https://travis-ci.org/airbnb/nerve.png?branch=master)](https://travis-ci.org/airbnb/nerve)
 
 # Nerve
 
